@@ -1,4 +1,4 @@
-# Club cybersecurite de notre etablissement
+# Club cybersécurité de notre établissement, ouvert aux passionnés du numérique
 
 ## Activités
 Initiation à Git
