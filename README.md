@@ -1,5 +1,5 @@
-ï»¿# TD Git et Github
+# TD Git et Github
 
-## ActivitÃ©s
-Initiation Ã  Git
-DÃ©couverte de GitHub
+## Activités
+Initiation à Git
+Découverte de GitHub
