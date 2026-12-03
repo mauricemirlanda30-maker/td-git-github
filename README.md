@@ -1,4 +1,4 @@
-# TD Git et Github
+# Club cybersecurite de notre etablissement
 
 ## Activités
 Initiation à Git
